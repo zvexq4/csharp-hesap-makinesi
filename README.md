@@ -28,7 +28,7 @@ Toplam 8
 [.NET SDK](https://dotnet.microsoft.com/download) kurulu olmalı.
 
 ```bash
-git clone git@github.com:KULLANICIADIN/csharp-hesap-makinesi.git
+git clone git@github.com:zvexq4/csharp-hesap-makinesi.git
 cd csharp-hesap-makinesi
 dotnet run
 ```
